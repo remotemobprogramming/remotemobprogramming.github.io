@@ -1,3 +1,8 @@
+---
+description: >-
+  How the rest of the team acts towards the typist in Remote Mob Programming:
+  be intentional, accurate, polite and patient, and speak with one voice.
+---
 ## *DRAFT* How to act towards the typist
 
 The rest of the team develop software, using the [typist](typist) as a smart voice-controlled input device.

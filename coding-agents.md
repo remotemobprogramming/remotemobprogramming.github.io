@@ -1,3 +1,15 @@
+---
+description: >-
+  Mob programming never felt right with a coding agent, until the agent became the typist:
+  the team talks and points with visual mode, and reviews the result.
+author: Simon Harrer
+date: 2026-12-11
+image:
+  path: /images/visual-mode.jpg
+  width: 1200
+  height: 630
+  alt: “Make this bigger.” Visual mode for Claude Code. Talk and point at your screen.
+---
 ## Remote Mob Programming in the Age of Coding Agents
 
 _By [Simon Harrer](https://simonharrer.com), December 2026_

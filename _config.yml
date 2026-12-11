@@ -2,3 +2,16 @@ plugins:
   - jekyll-sitemap
 markdown: kramdown
 title: Remote Mob Programming
+tagline: How we do Remote Mob Programming.
+description: >-
+  Remote Mob Programming combines Mob Programming with working as a distributed team.
+  Here is how we do it: the essentials, our tools, and a free book.
+defaults:
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /images/social-card.jpg
+        width: 1200
+        height: 630
+        alt: A laptop in a video call, with the essentials of Remote Mob Programming drawn around it

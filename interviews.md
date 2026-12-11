@@ -1,3 +1,8 @@
+---
+description: >-
+  How does your team do Remote Mob Programming? Answer six questions about your experience
+  and add them with a pull request.
+---
 # Remote Mob Programming
 
 Learn from teams introducing and using remote mob programing all around the world.

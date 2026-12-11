@@ -1,3 +1,8 @@
+---
+description: >-
+  Find the rotation time for your mob: enter the number of participants and see how long
+  a turn may take so that your next turn comes within 30, 45 or 60 minutes.
+---
 *Time to next turn* is one of the main drivers of participant engagement. In other words, the higher the time to next turn, the higher the probability to become disengaged.
 
 <div>

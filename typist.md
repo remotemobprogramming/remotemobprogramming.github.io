@@ -1,3 +1,8 @@
+---
+description: >-
+  How to be a responsible typist in Remote Mob Programming: be reactive, patient,
+  deliberate and calm, and hand over on time.
+---
 ## How to act as a typist
 
 The [rest of the team](restoftheteam) develop software, using the typist (a.k.a. the driver) as a smart voice-controlled input device.
