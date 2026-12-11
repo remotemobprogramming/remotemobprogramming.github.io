@@ -16,9 +16,48 @@
       .footer-logo {
         width: 150px;
       }
+
+      .banner {
+        display: block;
+        padding: 0.75rem 1rem;
+        background: #24292e;
+        color: #fff;
+        font-size: 16px;
+        line-height: 1.5;
+        text-align: center;
+      }
+
+      .banner:hover {
+        background: #000;
+        color: #fff;
+        text-decoration: none;
+      }
+
+      .banner:hover .banner-text {
+        text-decoration: underline;
+      }
+
+      .banner-label {
+        display: inline-block;
+        margin-right: 0.5rem;
+        padding: 0 0.6em;
+        border-radius: 2em;
+        background: #fff;
+        color: #24292e;
+        font-size: 12px;
+        font-weight: 600;
+        line-height: 20px;
+        text-transform: uppercase;
+        vertical-align: middle;
+      }
     </style>
   </head>
   <body>
+    {% unless page.name == "coding-agents.md" %}
+    <a class="banner" href="{{ "/coding-agents" | relative_url }}">
+      <span class="banner-label">New</span><span class="banner-text">Remote Mob Programming in the Age of Coding Agents</span> <span aria-hidden="true">&rarr;</span>
+    </a>
+    {% endunless %}
     <div class="container-lg px-3 my-5 markdown-body">
       {% if site.title and site.title != page.title %}
       <h1><a href="{{ "/" | absolute_url }}">{{ site.title }}</a></h1>
