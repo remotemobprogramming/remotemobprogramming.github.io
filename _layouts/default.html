@@ -13,7 +13,27 @@
         margin-bottom: 1rem;
       }
       
+      .footer-supporter {
+        display: inline-block;
+        margin-right: 0.75rem;
+        color: #586069;
+        vertical-align: bottom;
+      }
+
+      .footer-supporter:hover {
+        text-decoration: none;
+      }
+
+      .footer-supporter span {
+        display: block;
+        margin-bottom: 6px;
+        font-size: 10px;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+      }
+
       .footer-logo {
+        display: block;
         width: 150px;
       }
 
@@ -72,11 +92,12 @@
       {% endif %}
     </div>
     <footer class="footer">
-      <a href="https://www.innoq.com">
-        <img src="/images/supported-by-innoq--petrol-apricot.svg" class="footer-logo" />
+      <a class="footer-supporter" href="https://www.entropy-data.com">
+        <span>Supported by</span>
+        <img src="/images/entropy-data-logo.svg" class="footer-logo" alt="Entropy Data" />
       </a>
-      <a href="https://www.innoq.com/en/impressum/">Legal Notice</a>
-      <a href="https://www.innoq.com/en/datenschutz/">Privacy</a>
+      <a href="https://www.entropy-data.com/legal-notice">Legal Notice</a>
+      <a href="https://www.entropy-data.com/privacy-policy">Privacy</a>
     </footer>
     <script src="{{ "assets/javascript/anchor-js/anchor.min.js" | relative_url }}"></script>
     <script>anchors.add();</script>
